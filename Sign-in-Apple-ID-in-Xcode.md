@@ -1,3 +1,4 @@
+```
 ~/proj/myapp => flutter run
 Launching lib/main.dart on Wei’s iPhone in debug mode...
 ════════════════════════════════════════════════════════════════════════════════
@@ -26,3 +27,4 @@ For more information, please visit:
 Or run on an iOS simulator without code signing
 ════════════════════════════════════════════════════════════════════════════════
 No development certificates available to code sign app for device deployment
+```
